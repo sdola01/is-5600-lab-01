@@ -14,3 +14,223 @@ body {
 }
 
 /* add styles here */
+
+/* Style the header section */
+header {
+  background-image: url("images/header-background.jpg"); /* make sure the image name matches your folder */
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 500px;
+}
+
+/* Style the navigation bar */
+nav {
+  background-image: url("images/logo.svg");
+  background-size: 60px;
+  background-repeat: no-repeat;
+  background-position: 10px 5px;
+  padding: 20px;
+  height: 100px;
+}
+
+/* Optional: Make the nav menu look nice */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding-left: 80px; /* space for the logo */
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Style for normal link */
+nav a:link {
+  color: black;               /* normal color */
+  text-decoration: none;      /* removes underline */
+  font-weight: bold;
+  padding: 8px 12px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Style for visited links */
+nav a:visited {
+  color: black;
+}
+
+/* Style for hover (when mouse moves over) */
+nav a:hover {
+  color: green;
+  background-color: rgba(255, 255, 255, 0.1); /* soft hover effect */
+  border-radius: 5px;
+}
+
+nav ul {
+  margin-left: 80px;   /* pushes links to the right, away from the logo */
+  margin-top: 0;       /* removes any extra top space */
+  padding: 0;          /* removes default padding */
+}
+/* Navigation link styles */
+nav a {
+  color: #51279b;           /* normal link color */
+  text-decoration: none;    /* remove underline */
+  padding: 10px;            /* space around text */
+  font-weight: 600;         /* make it boldish */
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* When the link was visited */
+nav a:visited {
+  color: #8662c7;           /* slightly lighter purple */
+}
+
+/* When the mouse hovers over the link */
+nav a:hover {
+  color: #8662c7;
+  text-decoration: underline;
+}
+
+/* Optional: while clicking the link */
+nav a:active {
+  color: #341c75;           /* darker color when clicked */
+}
+header div {
+  margin: 100px 0 0 80px; /* top | right | bottom | left */
+  color: white;            /* make the text visible over the image */
+  font-family: 'Open Sans', sans-serif;
+}
+header div h2, header div p {
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+header div {
+  background-color: rgba(0, 0, 0, 0.3);
+  display: inline-block;
+  padding: 20px;
+  border-radius: 8px;
+}
+/* Position and color the text in the hero area */
+header div {
+  margin: 100px 0 0 80px;
+  color: white; /* this color applies to all text inside this div */
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Style the main heading */
+header h2 {
+  font-size: 48px;
+  margin-bottom: 0.5rem; /* small space below heading */
+}
+
+/* Style the subheading paragraph */
+header p {
+  font-size: 24px;
+  margin-bottom: 1.5rem; /* slightly larger gap below paragraph */
+}
+header h2, header p {
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+/* Style the "LEARN MORE" button in the hero area */
+header div a {
+  background-color: #51279b;   /* main button color */
+  color: white;                /* text color */
+  padding: 10px 20px;          /* space around text */
+  text-decoration: none;       /* remove underline */
+  border-radius: 5px;          /* rounded corners */
+  font-weight: 600;
+  display: inline-block;       /* keeps padding consistent */
+}
+
+/* Change color when user hovers over button */
+header div a:hover {
+  background-color: #8662c7;   /* lighter purple on hover */
+}
+Now we need to style the cards. The card <div> elements need to be on a single line, so set the display property of each card to float left. For the <div> within the card (and its contents), set their padding and margins to get a similar appearance as Figure 4.43.
+/* Note we can use the .card class selector here, as a class has been assigned to the <section> elements. */
+.card {
+  float: left;
+  display: inline-block;
+  width: calc(33% - 10px);
+  margin: 10px 5px;
+  background-color: white;
+}
+/* Style the card content */
+.card div {
+  padding: 20px 5px; /* space inside each card’s text area */
+  text-align: left;  /* make sure content stays left-aligned */
+}
+
+/* Make the image expand to the full width of the card */
+.card img {
+  width: 100%;
+  height: auto; /* keeps image proportions correct */
+  display: block;
+}
+
+/* Style the description paragraph */
+.card div.description {
+  font-size: 12px;
+  color: #333; /* optional: darker text for readability */
+}
+
+/* Style the card heading */
+.card h3 {
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+/* Style the social stats section under each card */
+.social {
+  margin-top: 1rem;
+  font-size: 12px;
+}
+
+/* Style the icons and spacing */
+.social span {
+  background-size: contain;     /* fit image inside area */
+  background-repeat: no-repeat; /* no repeating icon */
+  padding-left: 25px;           /* space so text doesn't overlap icon */
+  margin-right: 10px;           /* space between heart and comment */
+  display: inline-block;        /* keeps icon and number together */
+  vertical-align: middle;       /* aligns them nicely on one line */
+}
+
+/* Heart icon */
+.social .heart {
+  background-image: url("images/heart.png");
+}
+
+/* Comment icon */
+.social .comment {
+  background-image: url("images/comment.png");
+}
+/* Refactor: Use flexbox for layout instead of floats */
+main {
+  display: flex;
+  flex-wrap: wrap;         /* allows cards to wrap to the next line */
+  justify-content: space-between; /* removes extra gaps evenly */
+  gap: 10px;               /* space between cards */
+  padding: 10px;           /* optional padding around content */
+}
+
+/* Remove old float-based layout */
+.card {
+  float: none;             /* disable floats */
+  display: flex;
+  flex-direction: column;  /* stack image, text, etc. vertically */
+  width: 32%;              /* 3 cards per row with small gap */
+  background-color: white;
+  border-radius: 5px;
+  overflow: hidden;        /* keeps image corners clean */
+}
+
+/* Optional: adjust card content */
+.card div {
+  padding: 15px;
+  text-align: left;
+}
